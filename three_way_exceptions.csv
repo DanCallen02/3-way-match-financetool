@@ -1,0 +1,16 @@
+purchase_order_id,expected_amount,total_grn_amount,total_invoice_amount,invoice_matches_po,grn_matches_po,three_way_match
+4500000057,4131.0,4131.0,,False,True,False
+4500000109,12650.04,12650.04,,False,True,False
+4500000129,2639.25,2639.25,,False,True,False
+4500000248,5816.25,5816.25,,False,True,False
+4500000254,2274.8,2274.8,,False,True,False
+4500000255,6152.3,6152.3,,False,True,False
+4500000425,8433.36,8433.36,,False,True,False
+4500000566,2042.15,2042.15,,False,True,False
+4500000627,2731.05,2731.05,,False,True,False
+4500000752,4360.5,4360.5,,False,True,False
+4500000760,9756.24,9756.24,,False,True,False
+4500000785,5092.45,5092.45,,False,True,False
+4500000861,4401.3,4401.3,,False,True,False
+4500000871,4314.6,4314.6,,False,True,False
+4500000908,6472.5,6472.5,7472.5,False,True,False
